@@ -1,1 +1,2 @@
-*.pptx # keeps the PowerPoint files private
+# keeps the PowerPoint files private
+*.pptx

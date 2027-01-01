@@ -59,7 +59,8 @@ window.SITE = {
       desc: "Point-kernel method that localizes nuclear material to within 10 cm and quantifies it to within 5% using six ³He neutron counters. The Python framework handles complex facility geometries. Recipient of the INMM Student Paper Award.",
       tags: ["Python", "Inverse problems", "Nuclear safeguards"], image: "assets/images/thumbs/glovebox.png", repo: "", demo: "",
       files: [
-        { label: "paper", url: "assets/papers/INMM2024.pdf" } ] },
+        { label: "paper", url: "assets/papers/INMM2024.pdf" },
+        { label: "poster", url: "assets/presentations/INMM_POSTER.pdf" } ] },
     { title: "Thermal Radiative Transport with BDF2", id: "bdf2-trt", summary: "Higher-order time integration for thermal radiative transport.", org: "LLNL Global Security / Texas A&M",
       desc: "C++ thermal radiative transport code comparing semi- and fully implicit time integration, extended with a BDF2 discretization I derived for the nonlinear equation. Advised by Dr. Jim Morel.",
       tags: ["C++", "Numerical methods", "Time integration"], image: "assets/images/thumbs/bdf2-trt.png", repo: "", demo: "",
